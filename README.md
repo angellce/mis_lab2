@@ -1,4 +1,6 @@
 ![Categories](screenshots/categories.png)
+![Search categories](screenshots/search_categories.png)
 ![Meals](screenshots/meals.png)
+![Search meals](screenshots/search_meals.png)
 ![Recipe](screenshots/recipe.png)
 ![Random recipe](screenshots/random.png)
